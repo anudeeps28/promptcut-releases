@@ -1,2 +1,2 @@
 # promptcut-releases
-PromptCut desktop installers and update files. The app's code is not here.
+Aidit Studio desktop installers and update files. The app's code is not here.
